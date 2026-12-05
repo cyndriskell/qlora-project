@@ -1,0 +1,9 @@
+# torch is preinstalled on Colab with CUDA; install it separately for local use
+transformers>=5.26
+peft>=0.22
+trl>=1.19
+datasets>=5.2
+accelerate>=1.16
+bitsandbytes>=0.50
+evaluate>=0.4
+pandas

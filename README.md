@@ -10,7 +10,7 @@ find . -name '*.py' -type f -printf '%T@ %p\n' | sort -rn | head -10 | cut -d' '
 
 The fine-tuned model's outputs are then compared with the base model's to measure improvements in accuracy and response quality.
 
-Training uses QLoRA (4-bit quantization + LoRA) so it fits on a single local GPU, with Hugging Face [PEFT](https://github.com/huggingface/peft) for the adapters and [TRL](https://github.com/huggingface/trl) for supervised fine-tuning.
+Training uses QLoRA (4-bit quantization + LoRA) to keep memory use low on a single Colab NVIDIA GPU, with Hugging Face [PEFT](https://github.com/huggingface/peft) for the adapters and [TRL](https://github.com/huggingface/trl) for supervised fine-tuning.
 
 ## Team
 
