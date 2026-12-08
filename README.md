@@ -14,6 +14,10 @@ The base model is [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.
 
 Training uses QLoRA (4-bit quantization + LoRA) to keep memory use low on a single Colab NVIDIA GPU, with Hugging Face [PEFT](https://github.com/huggingface/peft) for the adapters and [TRL](https://github.com/huggingface/trl) for supervised fine-tuning.
 
+## Results
+
+The trained adapter can be found in the sample_outputs directory, it is a split file which should be cat'd together (cat qwen* > qwen~.tar.gz) before untaring
+
 ## Team
 
 | Name | GitHub |
