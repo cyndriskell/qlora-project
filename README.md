@@ -10,6 +10,8 @@ find . -name '*.py' -type f -printf '%T@ %p\n' | sort -rn | head -10 | cut -d' '
 
 The fine-tuned model's outputs are then compared with the base model's to measure improvements in accuracy and response quality.
 
+The base model is [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct), chosen because its out-of-the-box NL-to-Bash accuracy is modest, leaving room for fine-tuning to show a clear improvement.
+
 Training uses QLoRA (4-bit quantization + LoRA) to keep memory use low on a single Colab NVIDIA GPU, with Hugging Face [PEFT](https://github.com/huggingface/peft) for the adapters and [TRL](https://github.com/huggingface/trl) for supervised fine-tuning.
 
 ## Team
